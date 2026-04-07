@@ -1,0 +1,96 @@
+# Ultralytics YOLO 🚀, AGPL-3.0 license
+# COCO 2017 dataset https://cocodataset.org by Microsoft
+# Documentation: https://docs.ultralytics.com/datasets/detect/coco/
+# Example usage: yolo train data=coco.yaml
+# parent
+# ├── ultralytics
+# └── datasets
+#     └── coco ← downloads here (20.1 GB)
+
+# moncake
+#path: D:\课题\横向\大族激光3D\dataset  # dataset root dir
+path: F:/weichang
+train: images/train  # train images (relative to 'path') 118287 images
+val: images/val  # val images (relative to 'path') 5000 images
+test: images/test  # 20288 of 40670 images, submit to https://competitions.codalab.org/competitions/20794
+
+# Classes
+# names:   #####神经不分左右
+#   0: IMP
+#   1: SHP
+#   2: HN
+#   3: PN
+#   4: NVB
+# nc: 5
+
+names:     #####神经分左右
+  0: LIMP   
+  1: RIMP
+  2: SHP
+  3: RHN
+  4: LHN
+  5: RPN
+  6: LPN
+  7: RNVB
+  8: LNVB
+nc: 9
+
+# names:  #####器械
+#   0: UCD  
+#   1: IC
+#   2: AC
+#   3: DC
+#   4: SD
+#   5: BC
+#   6: EH
+# nc: 7
+
+# names:   #####血管
+#   0: IMA  
+#   1: LU
+#   2: RU
+# nc: 3
+
+# names:    #####所有
+#   0: UCD
+#   1: LU
+#   2: LMR
+#   3: IC
+#   4: AC
+#   5: RMR
+#   6: IMA
+#   7: LIMP
+#   8: TL
+#   9: RIMP
+#   10: RU
+#   11: DF
+#   12: SHP
+#   13: EH
+#   14: DC
+#   15: SD
+#   16: RHN
+#   17: LHN
+#   18: RF
+#   19: RPN
+#   20: LPN
+#   21: BC
+#   22: RSV
+#   23: PG
+#   24: LSV
+#   25: RNVB
+#   26: LNVB
+#   27: VPW
+#   28: ERSV
+#   29: DG
+#   30: xst
+#   31: rhn
+#   32: rpn
+#   33: RIU
+#   34: LNPN
+# nc: 35
+
+#names:
+#  0: nofall
+#  1: fall
+#nc: 2
+#yolo detect train data=coco.yaml model=yolov10n/s/m/b/l/x.yaml epochs=500 batch=256 imgsz=640 device=0,1,2,3,4,5,6,7
